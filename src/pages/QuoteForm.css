@@ -1,0 +1,484 @@
+/* Quote Page Layout */
+.quote-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  padding: 24px 0 40px;
+}
+
+.quote-content {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 32px;
+  align-items: start;
+}
+
+/* Form Styles */
+.quote-form {
+  background: white;
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.form-section {
+  margin-bottom: 32px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.form-section:last-of-type {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.section-title {
+  margin: 0 0 20px 0;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.section-title::before {
+  content: "";
+  width: 4px;
+  height: 20px;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-radius: 2px;
+}
+
+/* Form Layout */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  color: #374151;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.form-input {
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background: white;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.form-input.error {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.form-input.error:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1);
+}
+
+.error-message {
+  color: #ef4444;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.form-help {
+  color: #6b7280;
+  margin-top: 4px;
+}
+
+/* Submit Button */
+.submit-btn {
+  width: 100%;
+  margin-top: 24px;
+  padding: 16px 24px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Quote Preview */
+.quote-preview {
+  position: sticky;
+  top: 24px;
+}
+
+.preview-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.preview-title {
+  margin: 0 0 20px 0;
+  color: #1e293b;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.preview-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.preview-section h4 {
+  margin: 0 0 12px 0;
+  color: #374151;
+  font-weight: 600;
+}
+
+.preview-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.preview-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+.item-name {
+  color: #374151;
+  flex: 1;
+  margin-right: 8px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.item-quantity {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Price Breakdown */
+.price-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.price-row.discount {
+  color: #059669;
+}
+
+.price-row.discount span {
+  color: #059669;
+}
+
+.price-row.total {
+  padding-top: 12px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.price-row.total span {
+  color: #1e293b;
+}
+
+/* Quote Summary (Success Page) */
+.quote-summary {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.quote-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.success-icon {
+  font-size: 64px;
+  color: #22c55e;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.quote-header h1 {
+  margin: 0 0 12px 0;
+  color: #1e293b;
+}
+
+.quote-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+/* Quote Details */
+.quote-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.quote-info-card,
+.quote-financial-summary {
+  padding: 24px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.quote-info-card h3,
+.quote-financial-summary h3 {
+  margin: 0 0 16px 0;
+  color: #1e293b;
+}
+
+.quote-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.meta-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.meta-item .label {
+  color: #6b7280;
+}
+
+.meta-item .value {
+  color: #1e293b;
+  font-weight: 500;
+}
+
+/* Financial Details */
+.financial-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.financial-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.financial-row.discount {
+  color: #059669;
+}
+
+.financial-row.discount .label,
+.financial-row.discount .value {
+  color: #059669;
+}
+
+.financial-row.total {
+  border-top: 2px solid #e2e8f0;
+  padding-top: 16px;
+  margin-top: 12px;
+}
+
+.financial-row.total .label,
+.financial-row.total .value {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.total-price {
+  font-size: 24px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+/* Quote Actions */
+.quote-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.export-actions,
+.navigation-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.export-actions .btn,
+.navigation-actions .btn {
+  flex: 1;
+  max-width: 200px;
+}
+
+/* Button Styles */
+.btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: inherit;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+}
+
+.btn-outline {
+  background: white;
+  color: #64748b;
+  border: 1px solid #e2e8f0;
+}
+
+.btn-outline:hover {
+  background: #f8fafc;
+  color: #1e293b;
+  border-color: #cbd5e1;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .quote-content {
+    grid-template-columns: 1fr 320px;
+    gap: 24px;
+  }
+
+  .quote-details {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .export-actions,
+  .navigation-actions {
+    flex-direction: column;
+  }
+
+  .export-actions .btn,
+  .navigation-actions .btn {
+    max-width: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .quote-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .quote-preview {
+    position: static;
+    order: -1;
+  }
+
+  .quote-form {
+    padding: 24px;
+  }
+
+  .quote-summary {
+    padding: 24px;
+    margin: 0 16px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .quote-details {
+    grid-template-columns: 1fr;
+  }
+
+  .export-actions,
+  .navigation-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .quote-header .success-icon {
+    font-size: 48px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quote-page {
+    padding: 16px 0;
+  }
+
+  .quote-form,
+  .preview-card {
+    padding: 16px;
+  }
+
+  .quote-summary {
+    padding: 20px;
+    margin: 0 12px;
+  }
+
+  .form-section {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+  }
+
+  .section-title {
+    margin-bottom: 16px;
+  }
+
+  .form-input {
+    padding: 10px 12px;
+  }
+
+  .submit-btn {
+    padding: 14px 20px;
+  }
+}
