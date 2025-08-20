@@ -5,6 +5,17 @@
 
 ---
 
+## Comentario:
+
+- Estimo haber realizado las partes **1, 2 y 3** correctamente.
+- Apliqué nuevos filtros y corregí los existentes en ProductFilters.tsx
+- Tales fueron integrados a ProductList.tsx
+- Creeé y envolví el proyecto con CartContext.tsx
+- Creeé las páginas Cart.tsx y QuoteForm.tsx, para el uso del carro y del formulario para empresas en el sitio web.
+- Considero que en donde menor influencia y tiempo de acción tuve fue en los estilos.
+
+Tiempo aplicado al desarrollo: 1 hora y 56 minutos, debido a problemas con poder pushear mis cambios aplicados al repositorio forkeado del de ustedes.
+
 ## 🚀 Comenzar
 
 ```bash
